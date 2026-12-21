@@ -15,7 +15,7 @@
 
 ### GOALS
 
-#### <u>Cadence</u>
+#### <ins>Cadence</ins>
 
 **Phase 2**
 - Integration with Island (specifically Brief) of Essentials through Tasker third-party integration
