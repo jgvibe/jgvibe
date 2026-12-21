@@ -10,7 +10,7 @@
 
 ### Late Dec 2026
 
-- proof of concept ('ScoopLog' one shot in Neon 4)
+- proof of concept ('ScoopLog' 1-shot in Neon 4)
 - whiteboarded my frankenstein budget app combining inspirations from My Money Pro, Expenso, Tallies and Minus -> staged/coached 1-shot 1.0 release. Refinement and feature enhancement to 1.6.
 
 ### GOALS
