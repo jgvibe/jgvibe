@@ -25,5 +25,5 @@
 - NotificationListener permission added to Cadence now that guardrails are removed
 - Feature implementation to listen to noti's, grab data and turn it into actionable Cadence automation thru the listener and regex
 
-**Phase 3**
+**Phase 4**
 - Implementation of WearOS companion
