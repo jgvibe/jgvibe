@@ -22,9 +22,9 @@
 - [ ] Realign versioning from v6.0 back to 1.6 to establish ghetto version control system 
 - [ ] UI Polish + audit of superfluous code
 - [ ] 7 day real world test
-- [ ] last adjustments before 2.0 release (unhook and hook to Android Studio)
+- [ ] last adjustments before 2.0 release
 
-**Phase 2**
+**Phase 2 (v2)** 
 - Integration with Island (specifically Brief) of Essentials through Tasker third-party integration
 
 **Phase 3**
