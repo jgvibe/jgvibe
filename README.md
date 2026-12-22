@@ -18,7 +18,7 @@
 
 **Phase 1 (Current)**
 - [x] Core app, "The DMZ" ledger, and Tallies tracker built & running
-- [x] Realign versioning from v6.0 back to 1.6 to establish ghetto version control system 
+- [x] Realign versioning from v6.0 back to v1.6 to establish ghetto version control system 
 - [X] UI Polish + audit of superfluous code
 - [ ] 7 day real world test
 - [ ] take scratchpad UI/UX/Bug notes from real world use test and whiteboard turns with Gemini to fix real-use-issues
