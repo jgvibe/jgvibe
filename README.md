@@ -26,20 +26,20 @@
 - [ ] last adjustments before 2.0 release
 
 **Phase 2 (v2.0)** 
-- App version now 2.0
+- App version now v2.0
 - Phase Goal: Integration with Island (specifically Brief) of Essentials through Tasker third-party integration
-- last adjustments before 3.0 release
+- last adjustments before v3.0 release
 
 **Phase 3**
 - Cadence development is unhooked from AI Studio/Play Store and run thru Android Studio to remove permission guardrails.
 - My repo added to Orion Store "Orbit" (personal tracker) so I continue to auto-fetch updates like in an automatic flow process like Play Store did when on guardrails. APKs now must be attached to releases to allow Orbit (in Orion) to fetch.
 - NotificationListener permission added to Cadence
 - Feature implementation to listen to notis, grab data and turn it into actionable Cadence automation thru the listener and regex
-- last adjustments before 4.0 release
+- last adjustments before v4.0 release
 
 **Phase 4**
 - Implementation of WearOS companion
 
 **Phase 5**
-- Cadence is moved to a maintenance life-cycle to prevent scope-creep or bloat.
+- Cadence is moved to a maintenance life-cycle (v5.0) to prevent scope-creep or bloat.
 - New app development cycle to continue examining AI Assisted Bespoke Application feasibility of real-world-use tools (in other words an app that solves a problem I actually have not an app that invents a problem to justify need for app to solve the invented problem!) 
