@@ -32,7 +32,7 @@
 
 **Phase 3**
 - Cadence development is unhooked from AI Studio/Play Store and run thru Android Studio to remove permission guardrails.
-- My repo added to Orion Store "Orbit" (personal tracker) so I continue to auto-fetch updates like in an automatic flow process like Play Store did when on guardrails. APKs now must be attached to releases to allow Orbit (in Orion) to fetch.
+- My repo added to Orion Store "Orbit" (personal tracker) so I continue to auto-fetch updates in an automatic flow process like Play Store did when on guardrails. APKs now must be attached to releases to allow Orbit (in Orion) to fetch.
 - NotificationListener permission added to Cadence
 - Feature implementation to listen to notis, grab data and turn it into actionable Cadence automation thru the listener and regex
 - last adjustments before v4.0 release
