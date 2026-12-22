@@ -19,8 +19,10 @@
 **Phase 1 (Current)**
 - [x] Core app, "The DMZ" ledger, and Tallies tracker built & running
 - [x] Realign versioning from v6.0 back to 1.6 to establish ghetto version control system 
-- [ ] UI Polish + audit of superfluous code
+- [X] UI Polish + audit of superfluous code
 - [ ] 7 day real world test
+- [ ] take scratchpad UI/UX/Bug notes from real world use test and whiteboard turns with Gemini to fix real-use-issues
+- [ ] Use Case Audit "do I need this to do more?"
 - [ ] last adjustments before 2.0 release
 
 **Phase 2 (v2)** 
@@ -30,6 +32,7 @@
 - After "feature-complete" stage of Phase 2, Cadence development is unhooked from AI Studio/Play Store and run thru Android Studio to remove guardrails.
 - NotificationListener permission added to Cadence now that guardrails are removed
 - Feature implementation to listen to noti's, grab data and turn it into actionable Cadence automation thru the listener and regex
+- Github added to Orion Store "Orbit" (personal tracker) so I continue to auto-fetch updates like Play Store flow, off guardrails getting new pushes from github served thru Orbit thru Orion Store
 
 **Phase 4**
 - Implementation of WearOS companion
