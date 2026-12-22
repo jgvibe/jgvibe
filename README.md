@@ -19,7 +19,7 @@
 
 **Phase 1 (Current)**
 - [x] Core app, "The DMZ" ledger, and Tallies tracker built & running
-- [ ] Realign versioning from v6.0 back to 1.6 to establish ghetto version control system 
+- [x] Realign versioning from v6.0 back to 1.6 to establish ghetto version control system 
 - [ ] UI Polish + audit of superfluous code
 - [ ] 7 day real world test
 - [ ] last adjustments before 2.0 release
