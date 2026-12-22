@@ -31,8 +31,8 @@
 **Phase 3**
 - After "feature-complete" stage of Phase 2, Cadence development is unhooked from AI Studio/Play Store and run thru Android Studio to remove guardrails.
 - NotificationListener permission added to Cadence now that guardrails are removed
-- Feature implementation to listen to noti's, grab data and turn it into actionable Cadence automation thru the listener and regex
-- Github added to Orion Store "Orbit" (personal tracker) so I continue to auto-fetch updates like Play Store flow, off guardrails getting new pushes from github served thru Orbit thru Orion Store
+- Feature implementation to listen to notis, grab data and turn it into actionable Cadence automation thru the listener and regex
+- My repo added to Orion Store "Orbit" (personal tracker) so I continue to auto-fetch updates like Play Store flow, off guardrails getting new pushes from Github served thru Orbit thru Orion Store
 
 **Phase 4**
 - Implementation of WearOS companion
