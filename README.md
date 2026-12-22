@@ -25,14 +25,21 @@
 - [ ] Use Case Audit "do I need this to do more?"
 - [ ] last adjustments before 2.0 release
 
-**Phase 2 (v2)** 
-- Integration with Island (specifically Brief) of Essentials through Tasker third-party integration
+**Phase 2 (v2.0)** 
+- App version now 2.0
+- Phase Goal: Integration with Island (specifically Brief) of Essentials through Tasker third-party integration
+- last adjustments before 3.0 release
 
 **Phase 3**
-- After "feature-complete" stage of Phase 2, Cadence development is unhooked from AI Studio/Play Store and run thru Android Studio to remove guardrails.
+- After Phase 2, Cadence development is unhooked from AI Studio/Play Store and run thru Android Studio to remove guardrails.
 - NotificationListener permission added to Cadence now that guardrails are removed
 - Feature implementation to listen to notis, grab data and turn it into actionable Cadence automation thru the listener and regex
 - My repo added to Orion Store "Orbit" (personal tracker) so I continue to auto-fetch updates like Play Store flow, off guardrails getting new pushes from Github served thru Orbit thru Orion Store
+- last adjustments before 4.0 release
 
 **Phase 4**
 - Implementation of WearOS companion
+
+**Phase 5**
+- Cadence is moved to a maintenance life-cycle to prevent scope-creep or bloat.
+- New app development cycle to continue examining AI Assisted Bespoke Application feasibility of real-world-use tools (in other words an app that solves a problem I actually have not an app that invents a problem to justify need for app to solve the invented problem!) 
