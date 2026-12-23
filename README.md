@@ -16,6 +16,12 @@
 ### Field Note: Naming Creates the Handle
 > *Neo "whoa" moment:* before something has a name, you can barely point at it—once it does, both humans and models can act on it.
 <img width="624" height="565" alt="image" src="https://github.com/user-attachments/assets/e653084f-9020-4c9a-9614-9bf5a124c837" />
+>
+
+Dec 22 - Neither Gemini or myself know how a function works lmfao. We debate the feasbility and economics of token-burn to ask Studio to explain the feature we told it to code. Amazing.
+
+<img width="526" height="218" alt="image" src="https://github.com/user-attachments/assets/7081208f-94e1-49fb-990a-0a9b832b177c" />
+<img width="631" height="366" alt="image" src="https://github.com/user-attachments/assets/25e3aeee-5e41-457e-aef5-dae41ec546c2" />
 
 #### <ins>Cadence</ins>
 
