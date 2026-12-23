@@ -35,3 +35,25 @@ Name it first. Then the external can align. Only after the naming (yes, this is 
 SKILLS ("@"skills) are GREAT. Set them up properly. Make a flow that works for you. Put Gemini in the skill you want for the action you need. IT HELPS. (Yum yum mode, i feed Gemini yum yums and she replies "YUM YUM" and keeps track. Yum yum = bug/ui/ux issue. When its time to vibe i say "are you hungry and call @yum-yum which tells Gemini to STFU and listen to my prompts. Each bug (yum yum) is "fed" to her individually in single prompt with "yum yum" acknowledgment. When the meal is done its right into @whiteboard where Gemini and I discuss the yum's individually and how to fix. I either take the wheel or lately just hand it off to Gemini. The more gemini produces better results the more she?he?it? gets the reigns and I call it "executive mode" where i still have ultimate veto. She whiteboards into a prompt for AI Studio and gives me a report about the prompt where i rubberstamp it off to studio or give my veto. 
 
 i hesitated so much on v2.0 when all i had to do was tell Gemini to look at a repo and read a doc. Its open source so we grab and add to our repo and i tell gemini to take the reigns and hand off to Studio and next thing we know were v2.0 when i was so "scared" to go big boy and just do v2.0 instead of pissing about in a nightmare world of 1.11.33 or whatever distraction. Gemini produces what i need with little guidance. Just the watchful eye and the ultimate veto. the point is to see if the tech can make things so dont be pussy to do it
+
+-
+
+Yo, we smash mics, but y'all wanna build
+
+But in the face of death, you can't kill
+
+And that's real, we feel what we feel
+
+But y'all muh'fuckers can't overstand skill
+
+If y'all stalk me, we Buck like Milwaukee
+
+But y'all, y'all just do a lot of talkin'
+
+And maybe that's why you fear what the Devil does
+
+Maybe that's the appeal of a metal slug
+
+You ain't a ghetto thug, you an actress
+
+That's unnatural like love between ~~NOPE~~
