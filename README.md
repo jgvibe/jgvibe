@@ -29,15 +29,17 @@ Dec 22 - Neither Gemini or myself know how a function works lmfao. We debate the
 - [x] Core app, "The DMZ" ledger, and Tallies tracker built & running
 - [x] Realign versioning from v6.0 back to v1.6 to establish ghetto version control system 
 - [X] UI Polish + audit of superfluous code
-- [ ] 7 day real world test
-- [ ] take scratchpad UI/UX/Bug notes from real world use test and whiteboard turns with Gemini to fix real-use-issues
-- [ ] Use Case Audit "do I need this to do more?"
-- [ ] last adjustments before 2.0 release
+- [ ] ~~7 day real world test~~
+- [ ] ~~take scratchpad UI/UX/Bug notes from real world use test and whiteboard turns with Gemini to fix real-use-issues~~
+- [ ] ~~Use Case Audit "do I need this to do more?"~~
+- [x] last adjustments before 2.0 release
 
 **Phase 2 (v2.0)** 
-- App version now v2.0
-- Phase Goal: Integration with Island (specifically Brief) of Essentials through Tasker third-party integration
-- last adjustments before v3.0 release
+- [x] App version now v2.0
+- [x] Phase Goal: Integration with Island (specifically Brief) of Essentials through Tasker third-party integration
+- [ ] Parity with Minus
+- [ ] Evolve past parity
+- [ ] last adjustments before v3.0 release
 
 **Phase 3**
 - Cadence development is unhooked from AI Studio/Play Store and run thru Android Studio to remove permission guardrails.
