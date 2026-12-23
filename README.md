@@ -19,7 +19,7 @@
 
 *Neo "whoa" moment:* before something has a name, you can barely point at it - once it does, both humans and models can act on it.
 
-TAKEAWAY: Whimsical analogies quickly manifest into actionable objects. Naming the unnamed animates the creation and unlocks the key to it's change. (<--makes sense the more weed you smoke and the harder you vibe code based on a LARP roleplay)
+TAKEAWAY: Whimsical analogies quickly manifest into actionable objects. Naming the unnamed animates the creation and unlocks the key to it's change.
 
 <img width="624" height="565" alt="image" src="https://github.com/user-attachments/assets/e653084f-9020-4c9a-9614-9bf5a124c837" />
 
