@@ -5,7 +5,6 @@
 - Examine the Dec 2026 feasibility of vibe-coding strictly through prompts with essentially zero coding knowledge.
 - Iterate on a bespoke niche app to test for degradation over time and see if prompting alone can sustain a complex, real-world usable tool.
 - Track the evolution of both my prompting skill and Gemini coding models at the 3, 6, 9, and 12-month marks of 2027 (the Dawn aka Step 1 of the Big One).
-
 ---
 
 ### Late Dec 2026
@@ -13,6 +12,10 @@
 - late to the party (Oct 2026)
 - proof of concept ('ScoopLog' 1-shot in Neon 4)
 - whiteboarded my frankenstein budget app combining inspirations from My Money Pro, Expenso, Tallies and Minus -> staged/coached 1-shot 1.0 compile
+
+### Field Note: Naming Creates the Handle
+> *Neo "whoa" moment:* before something has a name, you can barely point at it—once it does, both humans and models can act on it.
+<img width="624" height="565" alt="image" src="https://github.com/user-attachments/assets/e653084f-9020-4c9a-9614-9bf5a124c837" />
 
 #### <ins>Cadence</ins>
 
