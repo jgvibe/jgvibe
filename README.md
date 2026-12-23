@@ -14,7 +14,8 @@
 - whiteboarded my frankenstein budget app combining inspirations from My Money Pro, Expenso, Tallies and Minus -> staged/coached 1-shot 1.0 compile
 
 ### Field Note: Naming Creates the Handle
-> *Neo "whoa" moment:* before something has a name, you can barely point at it—once it does, both humans and models can act on it.
+<img width="342" height="547" alt="image" src="https://github.com/user-attachments/assets/4c4cfcd9-2607-4df7-8160-0bb2e181c9fc" />
+> *Neo "whoa" moment:* before something has a name, you can barely point at it - once it does, both humans and models can act on it.
 <img width="624" height="565" alt="image" src="https://github.com/user-attachments/assets/e653084f-9020-4c9a-9614-9bf5a124c837" />
 >
 
