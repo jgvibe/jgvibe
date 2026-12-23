@@ -37,7 +37,7 @@ Dec 22 - Neither Gemini or myself know how a function works lmfao. We debate the
 **Phase 2 (v2.0)** 
 - [x] App version now v2.0
 - [x] Phase Goal: Integration with Island (specifically Brief) of Essentials through island sdk (sameerasw/essentials)
-- [ ] Parity with Minus
+- [x] Parity with Minus
 - [ ] Evolve past parity
 - [ ] last adjustments before v3.0 release
 
