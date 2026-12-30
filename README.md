@@ -7,11 +7,10 @@
 - Track the evolution of both my prompting skill and Gemini coding models at the 3, 6, 9, and 12-month marks of 2027 (the Dawn aka Step 1 of the Big One).
 ---
 ### DEC 29 -- The UI Walk
-<img width="1134" height="795" alt="image" src="https://github.com/user-attachments/assets/ec0073c0-6fce-4a82-a624-d0681dabf5d1" />
-BEFORE
 
-<img width="495" height="684" alt="image" src="https://github.com/user-attachments/assets/db481bc6-fcf1-4e0d-997a-402ef6ef90d9" />
-AFTER
+| BEFORE | AFTER |
+| :---: | :---: |
+| <img alt="Before UI Walk" src="https://github.com/user-attachments/assets/ec0073c0-6fce-4a82-a624-d0681dabf5d1" /> | <img alt="After UI Walk" src="https://github.com/user-attachments/assets/db481bc6-fcf1-4e0d-997a-402ef6ef90d9" /> |
 
 I had Gemini (in whiteboard) and Helium blast away all what I call "persistent on-boarding" that LLMs are apparently prone to do. By that I mean the type of "here's how to use the software you've already used for years" type of UI copy. After Helium Low stumbled a few times on an easy UI pass I sent Helium EXTRA in to fix the fucking issue. Then Gemini taught me how to prompt Helium (Stil on EXTRA) to find the rest of the persistent-onboard-copy. And all the nasty grammar too. The result? Much cleaner UI! But it's a struggle to get it out. Especially with a niche bespoke app for a userbase of 1. I don't need to know how a feature works I'm the one who told you to build it! Oh dear...
 
