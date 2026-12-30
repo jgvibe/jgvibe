@@ -6,6 +6,12 @@
 - Iterate on a bespoke niche app to test for degradation over time and see if prompting alone can sustain a complex, real-world usable tool.
 - Track the evolution of both my prompting skill and Gemini coding models at the 3, 6, 9, and 12-month marks of 2027 (the Dawn aka Step 1 of the Big One).
 ---
+
+### DEC 30 -- Second Walk Back
+<img width="492" height="692" alt="image" src="https://github.com/user-attachments/assets/74a21431-8a61-4590-9704-01d0df76c3d7" />
+
+Going to unfuck this drawer more. Good point to Gemini "why do you need the All Apps button. Lots of screen space for a button you use twice a year, if at all". And then we find out it doesnt even work. Half baked idea from saying "I want my 4 stores in the bottom" and mixing it with a messy confused "and make it so I can swap all my apps into the 4 store slots if I want" The result is the correct 4 stores you specify and then a broken "All Apps" button in the same row!
+
 ### DEC 29 -- The UI Walk
 
 | BEFORE | AFTER |
