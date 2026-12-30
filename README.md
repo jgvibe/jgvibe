@@ -10,6 +10,8 @@
 ### DEC 30 -- Second Walk Back
 <img width="493" height="235" alt="image" src="https://github.com/user-attachments/assets/3bfe6585-5a16-41db-a1a3-2338c4889a8f" />
 <img width="492" height="692" alt="image" src="https://github.com/user-attachments/assets/74a21431-8a61-4590-9704-01d0df76c3d7" />
+<img width="1503" height="1041" alt="image" src="https://github.com/user-attachments/assets/c48a9a18-3266-4895-9776-9bd4ed39a856" />
+
 
 Going to unfuck this drawer more. Good point to Gemini "why do you need the All Apps button. Lots of screen space for a button you use twice a year, if at all". And then we find out it doesnt even work. Half baked idea from saying "I want my 4 stores in the bottom" and mixing it with a messy confused "and make it so I can swap all my apps into the 4 store slots if I want" The result is the correct 4 stores you specify and then a broken "All Apps" button in the same row!
 
