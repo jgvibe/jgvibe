@@ -28,6 +28,11 @@ Write notes here.
 ---
 -->
 
+### Dec 31, 2026 — Stumbling into "first principles" myself. Reinventing the wheel. Semantics vs Syntax. -- TL;DR: WHY AI SUCKS AT MAKING UI
+
+<img width="587" height="909" alt="image" src="https://github.com/user-attachments/assets/1bf88752-fa28-4075-8f65-a2c94febc8e8" />
+
+
 ### Dec 30, 2026 — Killed OneUI Dock
 
 Everything off the nasty OneUI dock now.
