@@ -30,7 +30,8 @@ Write notes here.
 
 ### Dec 31, 2026 — Stumbling into "first principles" myself. Reinventing the wheel. Semantics vs Syntax. -- TL;DR: WHY AI SUCKS AT MAKING UI
 
-<img width="436" height="1097" alt="image" src="https://github.com/user-attachments/assets/40e7a06b-feb2-4b36-97ae-1594885db19a" />
+<img width="467" height="1112" alt="image" src="https://github.com/user-attachments/assets/15cd9c20-7202-4bab-b7d0-17ff337b0cac" />
+
 
 
 
