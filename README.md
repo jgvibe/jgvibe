@@ -7,6 +7,10 @@
 - Track the evolution of both my prompting skill and Gemini coding models at the 3, 6, 9, and 12-month marks of 2027 (the Dawn aka Step 1 of the Big One).
 ---
 
+### Killed OneUI Dock
+<img width="542" height="954" alt="image" src="https://github.com/user-attachments/assets/30bde67e-e6c4-4d82-b36e-c6fc70f445ba" />
+Everything off the nasty OneUI dock now
+
 ### DEC 30 -- Second Walk Back
 <img width="493" height="235" alt="image" src="https://github.com/user-attachments/assets/3bfe6585-5a16-41db-a1a3-2338c4889a8f" />
 <img width="492" height="692" alt="image" src="https://github.com/user-attachments/assets/74a21431-8a61-4590-9704-01d0df76c3d7" />
