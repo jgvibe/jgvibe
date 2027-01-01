@@ -30,7 +30,7 @@ Write notes here.
 
 ### Dec 31, 2026 — The Arrow Method
 
-<img width="497" height="440" alt="image" src="https://github.com/user-attachments/assets/67231fe5-d0a7-4afb-a907-91d231c05862" />
+<img width="497" height="440" alt="image" src="https://github.com/user-attachments/assets/67231fe5-d0a7-4afb-a907-91d231c05862" /> <img width="318" height="212" alt="image" src="https://github.com/user-attachments/assets/e8ee4ab7-adbd-4e56-967e-81934b080310" />
 
 
 ### Dec 31, 2026 — Stumbling into "first principles" myself. Reinventing the wheel. Semantics vs Syntax. -- TL;DR: WHY AI SUCKS AT MAKING UI
@@ -44,7 +44,8 @@ Write notes here.
 
 Everything off the nasty OneUI dock now.
 
-<img width="542" height="954" alt="image" src="https://github.com/user-attachments/assets/30bde67e-e6c4-4d82-b36e-c6fc70f445ba" /> <img width="318" height="212" alt="image" src="https://github.com/user-attachments/assets/e8ee4ab7-adbd-4e56-967e-81934b080310" />
+<img width="542" height="954" alt="image" src="https://github.com/user-attachments/assets/30bde67e-e6c4-4d82-b36e-c6fc70f445ba" /> 
+
 
 
 ---
