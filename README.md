@@ -28,6 +28,10 @@ Write notes here.
 ---
 -->
 
+### Jan 1, 2027 — The Dawn
+
+<img width="398" height="584" alt="image" src="https://github.com/user-attachments/assets/6588a46b-4b38-4c59-9498-63bf26bec2f0" />
+
 ### Dec 31, 2026 — The Arrow Method
 
 <img width="114" height="35" alt="image" src="https://github.com/user-attachments/assets/d73b2a09-1350-460c-aeb4-227d2d8b3ab1" />
