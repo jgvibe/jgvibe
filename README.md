@@ -30,6 +30,8 @@ Write notes here.
 
 ### Dec 31, 2026 — The Arrow Method
 
+
+<img width="1006" height="587" alt="image" src="https://github.com/user-attachments/assets/f20804c4-5633-4562-aadf-221689cfecbd" />
 <img width="497" height="440" alt="image" src="https://github.com/user-attachments/assets/67231fe5-d0a7-4afb-a907-91d231c05862" /> <img width="318" height="212" alt="image" src="https://github.com/user-attachments/assets/e8ee4ab7-adbd-4e56-967e-81934b080310" />
 
 
